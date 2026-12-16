@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F0E4">
+<title>بيت — أرشيف يوسف</title>
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="%23152A4E"/><circle cx="32" cy="32" r="11" fill="%23B08A3E"/></svg>'>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">بيت</div>
+  <div class="top-actions">
+    <button class="icon-btn" id="share-btn" type="button" aria-label="رابط المشاركة">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 14h2v2h-2zM14 18h2v2h-2zM18 18h2v2h-2z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>كل اللي عملناه، في مكان واحد</h1>
+    <p class="hero-sub">أرشيف ملفاتك — نزّل أي ملف من أي جهاز عنده الرابط.</p>
+  </section>
+
+  <nav class="chips" id="chips"></nav>
+
+  <section id="sections"></section>
+
+  <p class="note">
+    النسخة دي للتنزيل بس. الرفع من عندك لسه محتاج النسخة اللي على كلاودفلير (مستنية توكن).
+  </p>
+
+  <footer class="foot">بيت — خاص بيك وبيا بس.</footer>
+</main>
+
+<div class="modal" id="share-modal" hidden>
+  <div class="modal-card">
+    <h3>شارك بيت</h3>
+    <p class="modal-sub">أي حد عنده الرابط ده يقدر ينزّل الملفات.</p>
+    <div class="qr-box" id="qr-box"></div>
+    <p class="qr-url" id="qr-url"></p>
+    <button class="btn primary" type="button" id="copy-btn">انسخ الرابط</button>
+    <button class="btn" type="button" id="share-close">تمام</button>
+  </div>
+</div>
+
+<script src="qrcode.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
